@@ -44,6 +44,7 @@ resources:
 #| label: setup
 #| include: false
 source("scripts/watercolor_landscapes.r")
+source("scripts/watercolor_bacteria.r")
 
 # Set overwrite = TRUE temporarily whenever you tweak a seed or palette
 make_watercolor_landscape_deck_bgs(list(
@@ -51,6 +52,13 @@ make_watercolor_landscape_deck_bgs(list(
   "bg-methods" = list(seed = 27, palette = "forest",     trees = TRUE, birds = FALSE),
   "bg-results" = list(seed = 42, palette = "sunset",     lake = TRUE,  birds = TRUE),
   "bg-closing" = list(seed = 88, palette = "dusk",       trees = FALSE, lake = TRUE)
+), overwrite = FALSE)
+# Set overwrite = TRUE temporarily whenever you tweak a seed or palette
+make_watercolor_bacteria_deck_bgs(list(
+  "bac-intro"   = list(seed = 12, palette = "agar_teal", n_cells = 45, morph = "all", dense_side = "right"),
+  "bac-methods" = list(seed = 27, palette = "darkfield", n_cells = 45, morph = "all", dense_side = "left"),
+  "bac-results" = list(seed = 42, palette = "gram_stain", n_cells = 45, morph = "all", dense_side = "right"),
+  "bac-closing" = list(seed = 88, palette = "petri_moss", n_cells = 45, morph = "all", dense_side = "left")
 ), overwrite = FALSE)
 ```
 
@@ -303,6 +311,24 @@ watercolor_landscape(seed = 42)
 # Closing {.split-left background-image="img/bg-closing.png" background-color="#F6F2F4"}
 
 - Dusk wash paired with `#F6F2F4` paper background.
+
+# Introduction {.split-right background-image="img/bac-intro.png" background-color="#D5E5E3"}
+
+- Each slide gets its own reproducible landscape.
+- Existing PNGs are skipped on re-render so `quarto preview` stays fast.
+
+# Methods {.split-left background-image="img/bac-methods.png" background-color="#d3d3d3"}
+
+- Flip to `.split-left` to alternate visual rhythm across slides.
+
+# Results {.split-right background-image="img/bac-results.png" background-color="#EEDFE9"}
+
+- Warm sunset wash paired with `#FAF0E6` paper background.
+
+# Closing {.split-left background-image="img/bac-closing.png" background-color="#DDE6D5"}
+
+- Dusk wash paired with `#F6F2F4` paper background.
+
 
 ## Get Started
 
