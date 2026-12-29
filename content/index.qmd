@@ -11,6 +11,7 @@ date-format: "dddd, [the] D[<sup style='font-size:65%;font-style:italic;'>th</su
 format:
   revealjs:
     theme: [custom-light.scss]
+    css: [timer.css, scientific-knowledge.css]
     logo: "fig/logo.svg"
     footer: "Data Intensive Biology Lab"
     chalkboard: 
@@ -203,6 +204,65 @@ This keeps your audience focused on one idea at a time.
 > --- Alan Kay
 
 Use blockquotes for citations, testimonials, or emphasis.
+
+## Break!
+
+Active lessons can be created to encourage engagement and easy working memory load.
+
+```{r}
+#| echo: false
+countdown::countdown(minutes = 5, seconds = 0, warn_when = 120, 
+                     right = "0%", top = "10%",
+                     blink_colon = TRUE, id = "special_timer")
+```
+
+## A foundation is key to pushing boundaries
+
+### Background
+
+::: {.notes}
+
+The inherently unstructured nature of graduate school is a big hurdle to pushing the boundary of what is know - there is no guide
+
+:::
+
+::: {.columns}
+
+Graduate school
+
+:::: {.column width="75%"}
+
+-   Understand what is known across a domain
+-   Identify and explain something that is unknown (Preferably, coherently)
+-   Ultimately, unstructured with many possible options
+
+::::
+
+:::: {.column width='25%'}
+
+::::
+
+:::
+
+::: {.absolute right="100" top="10%"}
+
+<div class="simple-sci-know">
+  <input type="checkbox" id="circle-toggle">
+  <label for="circle-toggle" class="circle">All Scientific Knowledge</label>
+  <div class="red-circle"></div>
+</div>
+
+:::
+
+::: {.absolute left="0" bottom="0"}
+
+<div class="wavy-sci-know">
+  <input type="checkbox" id="toggle-circle" />
+  <label for="toggle-circle" class="wavy-circle">All Scientific Knowledge</label>
+  <div class="red-circle"></div>
+</div>
+
+:::
 
 ## Get Started
 
