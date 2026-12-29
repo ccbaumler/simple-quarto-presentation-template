@@ -18,14 +18,14 @@
     "href": "index.html#data-pipeline",
     "title": "My Quarto Presentation Template",
     "section": "Data Pipeline",
-    "text": "Data Pipeline\n\n\n\n\n\nflowchart LR\n    A[Source Data] --&gt; B[Extract]\n    B --&gt; C[Transform]\n    C --&gt; D[Load]\n    D --&gt; E[(Data Warehouse)]\n    E --&gt; F[Analytics]\n    E --&gt; G[Dashboards]"
+    "text": "Data Pipeline\n\n\n\n\n\n\nflowchart LR\n    A[Source Data] --&gt; B[Extract]\n    B --&gt; C[Transform]\n    C --&gt; D[Load]\n    D --&gt; E[(Data Warehouse)]\n    E --&gt; F[Analytics]\n    E --&gt; G[Dashboards]"
   },
   {
     "objectID": "index.html#sequence-diagram",
     "href": "index.html#sequence-diagram",
     "title": "My Quarto Presentation Template",
     "section": "Sequence Diagram",
-    "text": "Sequence Diagram\n\n\n\n\n\nsequenceDiagram\n    participant U as User\n    participant A as API\n    participant D as Database\n\n    U-&gt;&gt;A: Request data\n    A-&gt;&gt;D: Query\n    D--&gt;&gt;A: Results\n    A--&gt;&gt;U: JSON response"
+    "text": "Sequence Diagram\n\n\n\n\n\n\nsequenceDiagram\n    participant U as User\n    participant A as API\n    participant D as Database\n\n    U-&gt;&gt;A: Request data\n    A-&gt;&gt;D: Query\n    D--&gt;&gt;A: Results\n    A--&gt;&gt;U: JSON response"
   },
   {
     "objectID": "index.html#mathematics",
@@ -75,6 +75,20 @@
     "title": "My Quarto Presentation Template",
     "section": "Quotes",
     "text": "Quotes\n\nThe best way to predict the future is to invent it.\n— Alan Kay\n\nUse blockquotes for citations, testimonials, or emphasis."
+  },
+  {
+    "objectID": "index.html#break",
+    "href": "index.html#break",
+    "title": "My Quarto Presentation Template",
+    "section": "Break!",
+    "text": "Break!\nActive lessons can be created to encourage engagement and easy working memory load."
+  },
+  {
+    "objectID": "index.html#a-foundation-is-key-to-pushing-boundaries",
+    "href": "index.html#a-foundation-is-key-to-pushing-boundaries",
+    "title": "My Quarto Presentation Template",
+    "section": "A foundation is key to pushing boundaries",
+    "text": "A foundation is key to pushing boundaries\nBackground\n\nThe inherently unstructured nature of graduate school is a big hurdle to pushing the boundary of what is know - there is no guide\n\n\nGraduate school\n\nUnderstand what is known across a domain\nIdentify and explain something that is unknown (Preferably, coherently)\nUltimately, unstructured with many possible options\n\n\n\n\n\n\n All Scientific Knowledge\n\n\n\n\n\n\n\n All Scientific Knowledge"
   },
   {
     "objectID": "index.html#get-started",
