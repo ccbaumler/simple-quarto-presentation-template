@@ -40,6 +40,20 @@ resources:
   - fig/
 ---
 
+```{r}
+#| label: setup
+#| include: false
+source("scripts/watercolor_landscapes.r")
+
+# Set overwrite = TRUE temporarily whenever you tweak a seed or palette
+make_watercolor_landscape_deck_bgs(list(
+  "bg-intro"   = list(seed = 12, palette = "misty_blue", lake = TRUE),
+  "bg-methods" = list(seed = 27, palette = "forest",     trees = TRUE, birds = FALSE),
+  "bg-results" = list(seed = 42, palette = "sunset",     lake = TRUE,  birds = TRUE),
+  "bg-closing" = list(seed = 88, palette = "dusk",       trees = FALSE, lake = TRUE)
+), overwrite = FALSE)
+```
+
 ## Features
 
 :::{.notes}
@@ -263,6 +277,32 @@ Graduate school
 </div>
 
 :::
+
+# A Dynamic Plot Slide
+
+```{r}
+#| echo: false
+#| fig-width: 10
+#| fig-height: 6
+watercolor_landscape(seed = 42)
+```
+
+# Introduction {.split-right background-image="img/bg-intro.png" background-color="#F7F3EB"}
+
+- Each slide gets its own reproducible landscape.
+- Existing PNGs are skipped on re-render so `quarto preview` stays fast.
+
+# Methods {.split-left background-image="img/bg-methods.png" background-color="#F4F3EC"}
+
+- Flip to `.split-left` to alternate visual rhythm across slides.
+
+# Results {.split-right background-image="img/bg-results.png" background-color="#FAF0E6"}
+
+- Warm sunset wash paired with `#FAF0E6` paper background.
+
+# Closing {.split-left background-image="img/bg-closing.png" background-color="#F6F2F4"}
+
+- Dusk wash paired with `#F6F2F4` paper background.
 
 ## Get Started
 

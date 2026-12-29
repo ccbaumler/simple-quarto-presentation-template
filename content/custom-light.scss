@@ -686,3 +686,27 @@ table.dataTable tbody td {
 table.dataTable thead th {
   font-size: 15px;   /* Header text */
 }
+
+/* styles.css */
+
+/* Landscape on the right half, text on the left */
+.reveal .slides section.split-right {
+  box-sizing: border-box;
+  padding-right: 53%;
+  text-align: left;
+}
+.reveal .slide-background.split-right .slide-background-content {
+  width: 50%;
+  left: 50%;
+}
+
+/* Landscape on the left half, text on the right */
+.reveal .slides section.split-left {
+  box-sizing: border-box;
+  padding-left: 53%;
+  text-align: left;
+}
+.reveal .slide-background.split-left .slide-background-content {
+  width: 50%;
+  left: 0;
+}
